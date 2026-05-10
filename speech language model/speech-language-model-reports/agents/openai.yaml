@@ -1,0 +1,7 @@
+interface:
+  display_name: "Speech Language Model Reports"
+  short_description: "Analyze speech LLM technical reports."
+  default_prompt: "Use $speech-language-model-reports to analyze a speech large model paper or technical report and write a structured Notion-ready note."
+
+policy:
+  allow_implicit_invocation: true
